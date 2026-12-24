@@ -19,6 +19,12 @@ h1{margin:26px 0 6px;font-size:clamp(34px,7vw,56px);color:#f2d67c;letter-spacing
 .btn:active{transform:translateY(1px)}
 .small{color:#a99cc4;font-size:15px;line-height:1.55}
 h2{color:#f2d67c;margin:34px 0 12px;font-size:26px}
+.pixcard{max-width:760px;margin:26px auto;background:linear-gradient(180deg,#241a3d,#171126);border:2px solid #d4af37;border-radius:20px;padding:34px 24px;box-shadow:0 0 44px rgba(212,175,55,.35),0 14px 40px rgba(0,0,0,.55)}
+.pixcard h2{margin:0 0 10px;font-size:clamp(28px,6vw,40px);text-shadow:0 2px 16px rgba(212,175,55,.45)}
+.pixqr{display:block;margin:20px auto;width:min(360px,88vw);border-radius:16px;border:3px solid #d4af37;background:#fff;padding:10px;box-shadow:0 10px 34px rgba(0,0,0,.6)}
+.pixkey{font-size:clamp(17px,4vw,21px);color:#e8dfc8}.pixkey b{color:#f2d67c}
+.pixcode{width:min(580px,94%);background:#0f0b1c;color:#e8dfc8;border:1px solid #6b559e;border-radius:10px;padding:14px;font-size:13.5px;word-break:break-all}
+.copybtn{border:0;cursor:pointer;font-family:inherit;margin-top:14px}
 .steps{max-width:640px;margin:0 auto;text-align:left;color:#ddd2b8;line-height:1.7;font-size:16.5px}
 .steps b{color:#f2d67c}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:860px;margin:16px auto}
@@ -39,6 +45,15 @@ footer a{color:#c9a94e}
 <a class="btn" href="https://github.com/xodosousa6-crypto/primordiais-do-vale/releases/download/cripta-v6/Primordiais-Masmorras.apk">Baixar Cripta Primordial</a>
 <p class="small">Download direto, sem cadastro. Grátis.<br>Instala lado a lado com o Primordiais do Vale, sem apagar nada.</p>
 </div>
+<div class="pixcard">
+<h2>🕯️ Apoie a criação 💛</h2>
+<p class="small" style="font-size:17px">A Cripta Primordial é gratuita. Se você curtiu a descida, apoie a criação com qualquer valor via Pix — ajuda a manter o jogo vivo e ganhando andares novos!</p>
+<img class="pixqr" src="pix-doacao-cripta.png" alt="QR Code Pix para doação à Cripta Primordial">
+<p class="pixkey">Chave Pix: <b>xodosousa6@gmail.com</b></p>
+<p class="small">Ou use o Pix copia-e-cola:</p>
+<textarea id="pixcode" class="pixcode" readonly rows="3">00020126700014br.gov.bcb.pix0120xodosousa6@gmail.com0224Doacao Cripta Primordial5204000053039865802BR5909GUILHERME6014LAGOA DO SITIO62200516CRIPTAPRIMORDIAL6304527B</textarea>
+<p><button class="btn copybtn" onclick="navigator.clipboard.writeText(document.getElementById('pixcode').value).then(function(){this.textContent='Código copiado! ✓'}.bind(this))">📋 Copiar código Pix</button></p>
+</div>
 <h2>Desça, lute, sobreviva</h2>
 <div class="grid">
 <div class="feat"><h3>🕯️ Andares sempre novos</h3><p>Masmorras geradas a cada descida: nenhum andar se repete, nenhuma run é igual à outra.</p></div>
@@ -52,6 +67,6 @@ footer a{color:#c9a94e}
 <li>Se o <b>Play Protect</b> mostrar um aviso, toque em <b>“Mais detalhes”</b> e depois em <b>“Instalar assim mesmo”</b> — é o aviso padrão para apps fora da Play Store.</li>
 <li>Pronto: abra a Cripta Primordial e boa descida! 🕯️</li>
 </ol>
-<h2>Apoie a criação</h2> <div class="card"> <p class="small" style="font-size:16.5px">A Cripta Primordial é gratuita. Se você curtiu a descida, apoie a criação com qualquer valor via Pix — ajuda a manter o jogo vivo e ganhando andares novos. 🕯️</p> <img src="pix-doacao-cripta.png" alt="QR Code Pix para doação à Cripta Primordial" style="width:min(280px,80vw);border-radius:14px;border:2px solid #d4af37;background:#fff;padding:8px"> <p class="small">Chave Pix: <b style="color:#f2d67c">xodosousa6@gmail.com</b></p> <p class="small">Ou use o Pix copia-e-cola:</p> <textarea id="pixcode" readonly rows="3" style="width:min(560px,92%);background:#0f0b1c;color:#e8dfc8;border:1px solid #4a3a6b;border-radius:10px;padding:12px;font-size:13px;word-break:break-all">00020126700014br.gov.bcb.pix0120xodosousa6@gmail.com0224Doacao Cripta Primordial5204000053039865802BR5909GUILHERME6014LAGOA DO SITIO62200516CRIPTAPRIMORDIAL6304527B</textarea> <p><button class="btn" style="border:0;cursor:pointer;font-family:inherit" onclick="navigator.clipboard.writeText(document.getElementById('pixcode').value).then(function(){this.textContent='Código copiado! ✓'}.bind(this))">Copiar código Pix</button></p> </div> <footer>Um jogo do universo <a href="index.html">Primordiais do Vale</a></footer>
+<footer>Um jogo do universo <a href="index.html">Primordiais do Vale</a></footer>
 </body>
 </html>
