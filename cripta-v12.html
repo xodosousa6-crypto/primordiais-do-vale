@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cripta Primordial — Download</title>
+<meta name="description" content="Cripta Primordial: RPG de masmorra no celular — cada andar é diferente. Baixe grátis para Android.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#e8dfc8;background:radial-gradient(1100px 600px at 50% -10%,#2a2140 0%,#14101f 55%,#0a0812 100%);min-height:100vh;text-align:center;padding:48px 18px 64px}
+.logo{width:92px;height:92px;margin:0 auto 10px;border:3px solid #d4af37;transform:rotate(45deg);display:flex;align-items:center;justify-content:center;border-radius:14px;background:#171226;box-shadow:0 0 34px rgba(212,175,55,.35)}
+.logo span{transform:rotate(-45deg);font-size:44px;color:#f2d67c}
+h1{margin:26px 0 6px;font-size:clamp(34px,7vw,56px);color:#f2d67c;letter-spacing:.5px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.sub{font-style:italic;color:#b9aed6;margin:0 0 8px;font-size:clamp(16px,3.4vw,20px)}
+.rule{width:min(520px,80%);height:2px;margin:26px auto;background:linear-gradient(90deg,transparent,#d4af37,transparent)}
+.card{max-width:760px;margin:22px auto;background:linear-gradient(180deg,#1d1730,#141021);border:1px solid #4a3a6b;border-radius:18px;padding:30px 24px;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+.ver{color:#cfc3a5;margin:0 0 16px}.ver b{color:#f2d67c}
+.btn{display:inline-block;background:linear-gradient(180deg,#f6dd8a,#d4af37);color:#241a05;font-weight:bold;font-size:clamp(19px,4vw,24px);padding:16px 38px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(212,175,55,.35)}
+.btn:active{transform:translateY(1px)}
+.small{color:#a99cc4;font-size:15px;line-height:1.55}
+h2{color:#f2d67c;margin:34px 0 12px;font-size:26px}
+.pixcard{max-width:760px;margin:26px auto;background:linear-gradient(180deg,#241a3d,#171126);border:2px solid #d4af37;border-radius:20px;padding:34px 24px;box-shadow:0 0 44px rgba(212,175,55,.35),0 14px 40px rgba(0,0,0,.55)}
+.pixcard h2{margin:0 0 10px;font-size:clamp(28px,6vw,40px);text-shadow:0 2px 16px rgba(212,175,55,.45)}
+.pixqr{display:block;margin:20px auto;width:min(360px,88vw);border-radius:16px;border:3px solid #d4af37;background:#fff;padding:10px;box-shadow:0 10px 34px rgba(0,0,0,.6)}
+.pixkey{font-size:clamp(17px,4vw,21px);color:#e8dfc8}.pixkey b{color:#f2d67c}
+.pixcode{width:min(580px,94%);background:#0f0b1c;color:#e8dfc8;border:1px solid #6b559e;border-radius:10px;padding:14px;font-size:13.5px;word-break:break-all}
+.copybtn{border:0;cursor:pointer;font-family:inherit;margin-top:14px}
+.steps{max-width:640px;margin:0 auto;text-align:left;color:#ddd2b8;line-height:1.7;font-size:16.5px}
+.steps b{color:#f2d67c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:860px;margin:16px auto}
+.feat{background:#161126;border:1px solid #3c2f5c;border-radius:14px;padding:18px;text-align:left}
+.feat h3{margin:0 0 8px;color:#f2d67c;font-size:18px}
+.feat p{margin:0;color:#c9bde0;line-height:1.55;font-size:15px}
+footer{margin-top:44px;color:#7d7099;font-size:14px}
+footer a{color:#c9a94e}
+</style>
+</head>
+<body>
+<div class="logo"><span>◆</span></div>
+<h1>Cripta Primordial</h1>
+<p class="sub">RPG de masmorra no celular — cada andar é diferente</p>
+<div class="rule"></div>
+<div class="card">
+<p class="ver">Versão atual: <b>v12</b> · 56,4 MB · Android</p>
+<a class="btn" href="https://github.com/xodosousa6-crypto/primordiais-do-vale/releases/download/cripta-v12/Primordiais-Masmorras.apk">Baixar Cripta Primordial</a>
+<p class="small">Download direto, sem cadastro. Grátis.<br>Instala lado a lado com o Primordiais do Vale, sem apagar nada.</p>
+</div>
+<div class="pixcard">
+<h2>🕯️ Apoie a criação 💛</h2>
+<p class="small" style="font-size:17px">A Cripta Primordial é gratuita. Se você curtiu a descida, apoie a criação com qualquer valor via Pix — ajuda a manter o jogo vivo e ganhando andares novos!</p>
+<img class="pixqr" src="pix-doacao-cripta.png" alt="QR Code Pix para doação à Cripta Primordial">
+<p class="pixkey">Chave Pix: <b>xodosousa6@gmail.com</b></p>
+<p class="small">Ou use o Pix copia-e-cola:</p>
+<textarea id="pixcode" class="pixcode" readonly rows="3">00020126700014br.gov.bcb.pix0120xodosousa6@gmail.com0224Doacao Cripta Primordial5204000053039865802BR5909GUILHERME6014LAGOA DO SITIO62200516CRIPTAPRIMORDIAL6304527B</textarea>
+<p><button class="btn copybtn" onclick="navigator.clipboard.writeText(document.getElementById('pixcode').value).then(function(){this.textContent='Código copiado! ✓'}.bind(this))">📋 Copiar código Pix</button></p>
+</div>
+<h2>Desça, lute, sobreviva</h2>
+<div class="grid">
+<div class="feat"><h3>🕯️ Andares sempre novos</h3><p>Masmorras geradas a cada descida: nenhum andar se repete, nenhuma run é igual à outra.</p></div>
+<div class="feat"><h3>💀 Chefes por andar</h3><p>Esqueletos, zumbis, leprosos e um chefe guardando a saída de cada nível da cripta.</p></div>
+<div class="feat"><h3>⚔️ Runs curtas</h3><p>Partidas rápidas que gastam menos bateria — perfeitas para jogar em qualquer pausa.</p></div>
+</div>
+<h2>Como instalar</h2>
+<ol class="steps">
+<li>Toque em <b>Baixar Cripta Primordial</b> e aguarde o download terminar.</li>
+<li>Abra o arquivo baixado e toque em <b>Instalar</b>. Se o Android pedir, permita instalar de fontes desconhecidas.</li>
+<li>Se o <b>Play Protect</b> mostrar um aviso, toque em <b>“Mais detalhes”</b> e depois em <b>“Instalar assim mesmo”</b> — é o aviso padrão para apps fora da Play Store.</li>
+<li>Pronto: abra a Cripta Primordial e boa descida! 🕯️</li>
+</ol>
+<footer>Um jogo do universo <a href="index.html">Primordiais do Vale</a></footer>
+</body>
+</html>
